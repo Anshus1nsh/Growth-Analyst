@@ -12,7 +12,7 @@ Growth Analyst.pdf → Outreach email drafts written using the **AIDCA framework
 
 Growth Analyst Dashboard.xlsx → A KPI-driven dashboard showing:
   - Marketing Funnel Analysis (MQL → SQL conversion tracking).  
-  - AIDCA Mapping** to measure effectiveness of outreach strategies.  
+  - AIDCA Mapping to measure effectiveness of outreach strategies.  
   - Campaign Debugging Signals to identify trust gaps and message–market misfit.  
 
 Key Learnings
